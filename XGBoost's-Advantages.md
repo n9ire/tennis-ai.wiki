@@ -1,5 +1,3 @@
-## Why XGBoost Works Well
-
 **Structured Data Performance**  
 Tennis data is mostly tabular: rankings, surfaces, form indicators, and head-to-head stats. XGBoost is built for exactly this kind of data.
 
