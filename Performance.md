@@ -1,7 +1,7 @@
 | Model | Accuracy | ROC AUC |
 |------|--------|----------------|
 | XGBoost V1-V3 | 70-75% | 80-85% |
-| XGBoost V4 (Latest Model) | 93.43% | 98.42% |
+| [XGBoost V4 (Latest Model)](https://github.com/n9ire/tennis-ai/blob/main/xgboost-models/xgboost-v4.ipynb) | 93.43% | 98.42% |
 | Neural Network (PyTorch) | 57-64%| 70% |
 
 ✅ Accuracy: 0.9343
