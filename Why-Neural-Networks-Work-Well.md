@@ -1,5 +1,3 @@
-## Why Neural Networks Work Well
-
 **Complex Pattern Learning**  
 Neural networks can model deep, non-linear relationships such as momentum, latent form, and indirect performance signals.
 
