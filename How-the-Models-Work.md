@@ -1,5 +1,3 @@
-## How the models work
-
 ### Elo preprocessing (core signal)
 `scripts/elo.py` computes **pre-match Elo ratings** by processing matches in **strict chronological order**, which is critical to avoid any form of data leakage.
 
