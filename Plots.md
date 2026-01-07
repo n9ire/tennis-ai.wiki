@@ -1,6 +1,4 @@
 ## Plots
 
-<div align="center">
-  <img src="images/elo_dataset_pp_2026-01-06 18:38:32.635334.png" width="400" />
-  <img src="images/elo_dataset_pp_2026-01-06 19:04:27.943331.png" width="400" />
-</div>
+![plot1](https://github.com/n9ire/tennis-ai/blob/main/images/elo_dataset_pp_2026-01-06%2018%3A38%3A32.635334.png)
+![plot2](https://github.com/n9ire/tennis-ai/blob/main/images/elo_dataset_pp_2026-01-06%2019%3A04%3A27.943331.png)
