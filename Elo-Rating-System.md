@@ -1,5 +1,3 @@
-## Elo Rating System
-
 **Definition**
 - The Elo rating system is used to measure a player’s relative skill level by updating their rating after each match based on the opponent’s strength and the match result. It provides a dynamic way to estimate how likely a player is to win against another.
 
