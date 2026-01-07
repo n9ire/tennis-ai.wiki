@@ -1,4 +1,4 @@
-<h1 align="center">Tennis AI Wiki!</h1>
+<h1 align="center">🎾 Tennis AI 🎾</h1>
 
 This wiki is a straightforward guide to what’s in this repo, how the models work.
 
