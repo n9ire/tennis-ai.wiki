@@ -1,4 +1,3 @@
-## Spiders Web
 
 - [My XGBoost Models](https://github.com/n9ire/tennis-ai/tree/main/xgboost-models)
 - [My Neural Network Models](https://github.com/n9ire/tennis-ai/tree/main/nns)
