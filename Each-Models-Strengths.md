@@ -1,5 +1,3 @@
-### Each Models Strengths
-
 | Aspect | XGBoost | Neural Network |
 |------|--------|----------------|
 | Best for | Tabular, structured data | Complex & temporal patterns |
